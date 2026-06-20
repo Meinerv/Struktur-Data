@@ -1,0 +1,501 @@
+kode,nama,harga,stok
+MIN001,Aqua 600ml,3000,30
+MIN002,Aqua 1500ml,6000,60
+MIN003,Aqua Galon,18000,180
+MIN004,Le Minerale 600ml,3000,30
+MIN005,Le Minerale 1500ml,6000,60
+MIN006,Vit 600ml,2500,20
+MIN007,Vit 1500ml,5500,50
+MIN008,Club 600ml,2500,20
+MIN009,Nestle Pure Life 600ml,3000,30
+MIN010,Cleo 550ml,3500,30
+MIN011,Cleo 1500ml,7000,70
+MIN012,Pocari Sweat 500ml,8000,80
+MIN013,Pocari Sweat 350ml,6000,60
+MIN014,Gatorade 500ml,8000,80
+MIN015,Mizone 500ml,6000,60
+MIN016,Mizone Pulpy 500ml,6500,60
+MIN017,Revive 500ml,8000,80
+MIN018,Powerade 500ml,8000,80
+MIN019,100Plus 325ml,7000,70
+MIN020,Pocari Sweat Ion Water 350ml,6000,60
+MIN021,Teh Botol Sosro 450ml,5000,50
+MIN022,Teh Botol Sosro 1L,9000,90
+MIN023,Teh Pucuk Harum 350ml,4000,40
+MIN024,Teh Pucuk Harum 1L,8000,80
+MIN025,Teh Gelas 200ml,2000,20
+MIN026,Fruit Tea Apple 350ml,4500,40
+MIN027,Fruit Tea Strawberry 350ml,4500,40
+MIN028,Sosro Thai Tea 250ml,4000,40
+MIN029,Ultra Teh Kotak 250ml,4000,40
+MIN030,Teh Kotak Jasmine 250ml,4000,40
+MIN031,Coca Cola 330ml,6000,60
+MIN032,Coca Cola 1500ml,13000,130
+MIN033,Sprite 330ml,6000,60
+MIN034,Fanta Strawberry 330ml,6000,60
+MIN035,Fanta Melon 330ml,6000,60
+MIN036,Pepsi 330ml,6000,60
+MIN037,Mountain Dew 330ml,6000,60
+MIN038,Big Cola 1500ml,8000,80
+MIN039,Schweppes 330ml,7000,70
+MIN040,Ale Ale 330ml,4000,40
+MIN041,Kopi Good Day Mocacinno 250ml,5000,50
+MIN042,Good Day Coffee Blend 250ml,5000,50
+MIN043,Kopi Luwak White Coffee 250ml,5000,50
+MIN044,Nescafe Ready to Drink 220ml,6000,60
+MIN045,Nescafe 3in1 Sachet,2500,20
+MIN046,Torabika Sachet,2000,20
+MIN047,ABC Susu Sachet,2500,20
+MIN048,Kapal Api Sachet,2000,20
+MIN049,Kopi Kenangan Sachhet,3000,30
+MIN050,Kopi Indocafe Sachet,2500,20
+MIN051,Susu Ultra Milk Full Cream 250ml,6000,60
+MIN052,Susu Ultra Milk Low Fat 250ml,6000,60
+MIN053,Susu Ultra Milk Coklat 250ml,6000,60
+MIN054,Susu Frisian Flag 200ml,5500,50
+MIN055,Susu Indomilk 200ml,5000,50
+MIN056,Susu Milo 200ml,6000,60
+MIN057,Susu Dancow 800gr,95000,950
+MIN058,Susu Bear Brand 189ml,8000,80
+MIN059,Yakult 5pcs,15000,150
+MIN060,Cimory Yogurt Drink 250ml,8000,80
+MIN061,Floridina Orange 350ml,4500,40
+MIN062,Pulpy Orange 350ml,6000,60
+MIN063,Minute Maid Pulpy 350ml,7000,70
+MIN064,Buavita Mangga 250ml,7000,70
+MIN065,Buavita Jambu 250ml,7000,70
+MIN066,ABC Juice Guava 250ml,5000,50
+MIN067,Nutrisari Jeruk Sachet,1500,10
+MIN068,Nutrisari Mangga Sachet,1500,10
+MIN069,Marimas Sachet,1000,10
+MIN070,Aquarius 500ml,7000,70
+MIN071,Monster Energy 330ml,15000,150
+MIN072,Kratingdaeng 150ml,6000,60
+MIN073,Extra Joss 150ml,5000,50
+MIN074,Hemaviton Jreng 150ml,6000,60
+MIN075,Lipovitan 150ml,6000,60
+MIN076,M-150 150ml,6000,60
+MIN077,Sting Energy 330ml,8000,80
+MIN078,Red Bull 250ml,14000,140
+MIN079,Hydro Coco 250ml,7000,70
+MIN080,Coco Original 330ml,7000,70
+MIN081,Vita Coco 330ml,15000,150
+MIN082,Golda Coffee Latte 200ml,8000,80
+MIN083,Espresso Kopi 250ml,7000,70
+MIN084,Oat Milk Oatside 250ml,12000,120
+MIN085,Milo Activ-Go 200ml,6500,60
+MIN086,Ovaltine 200ml,6000,60
+MIN087,Nestle Milo Sachet,3000,30
+MIN088,Susu Zee Vanila 200ml,6000,60
+MIN089,Anlene Gold 250ml,9000,90
+MIN090,Ensure Gold 237ml,25000,250
+MIN091,Tropicana Slim Susu,7000,70
+MIN092,Upland Tea 350ml,5000,50
+MIN093,Teh Javana 350ml,4500,40
+MIN094,Teh Botol Frestea 350ml,5000,50
+MIN095,Jasjus Sirup Cocopandan,12000,120
+MIN096,Nu Green Tea 330ml,5000,50
+MIN097,Ichi Ocha 350ml,5000,50
+MIE001,Indomie Goreng,3500,30
+MIE002,Indomie Soto,3500,30
+MIE003,Indomie Rendang,3500,30
+MIE004,Indomie Kari Ayam,3500,30
+MIE005,Indomie Ayam Bawang,3500,30
+MIE006,Mie Sedap Goreng,3000,30
+MIE007,Mie Sedap Soto,3000,30
+MIE008,Mie Sedap Ayam Bawang,3000,30
+MIE009,Sarimi Ayam Bawang,2500,20
+MIE010,Supermi Goreng,2500,20
+MIE011,Pop Mie Ayam Bawang 75gr,5000,50
+MIE012,Pop Mie Goreng 75gr,5000,50
+MIE013,Sedaap Pop Mie 75gr,5000,50
+MIE014,Mie ABC Goreng,3000,30
+MIE015,Lemonilo Mie Goreng,5000,50
+SNA001,Chitato Rasa Sapi 68gr,9000,90
+SNA002,Chitato Rasa Ayam 68gr,9000,90
+SNA003,Lays Original 68gr,10000,100
+SNA004,Lays BBQ 68gr,10000,100
+SNA005,Pringles Original 107gr,25000,250
+SNA006,Pringles Sour Cream 107gr,25000,250
+SNA007,Cheetos Stik 55gr,8000,80
+SNA008,Cheetos Balls 55gr,8000,80
+SNA009,Qtela Singkong 40gr,7000,70
+SNA010,Doritos Nacho 68gr,12000,120
+SNA011,Qtela Tempe 40gr,7000,70
+SNA012,Taro Net 65gr,8000,80
+SNA013,Sponge Bob 50gr,6000,60
+SNA014,Twister Jagung 50gr,5000,50
+SNA015,Chiki Balls 60gr,7000,70
+SNA016,Superstar Jagung 60gr,6000,60
+SNA017,Muruku 60gr,5000,50
+SNA018,Ringkas 50gr,5000,50
+SNA019,Momogi 40gr,4000,40
+BIS001,Malkist Crackers 135gr,12000,120
+BIS002,Malkist Abon 65gr,8000,80
+BIS003,Biskuat Tiger 40gr,4000,40
+BIS004,Roma Kelapa 115gr,8000,80
+BIS005,Roma Marie 225gr,12000,120
+BIS006,Oreo Original 119gr,10000,100
+BIS007,Oreo Vanilla 119gr,10000,100
+BIS008,Monde Butter Cookies 150gr,15000,150
+BIS009,Ritz Crackers 115gr,12000,120
+BIS010,Good Time Choco Chips 72gr,9000,90
+BIS011,Khong Guan 1600gr,55000,550
+BIS012,Nissin Wafer 112gr,9000,90
+BIS013,Tango Wafer 130gr,10000,100
+BIS014,Bourbon Vanilla 112gr,10000,100
+BIS015,Presto Susu 112gr,9000,90
+SNA020,Richeese Nabati 145gr,12000,120
+SNA021,Richoco 145gr,12000,120
+SNA022,Piattos Cheese 68gr,10000,100
+SNA023,Nic Nac Cheese 68gr,8000,80
+COK001,Snickers 51gr,12000,120
+COK002,KitKat 35gr,8000,80
+COK003,Toblerone Milk 100gr,30000,300
+COK004,Dairy Milk 90gr,25000,250
+COK005,Silver Queen Cashew 58gr,12000,120
+COK006,Tango Dark Choco 55gr,8000,80
+COK007,Choki Choki 20gr,3000,30
+PER001,Yupi Gummy 55gr,5000,50
+PER002,Relaxa Permen Kayu Putih,1000,10
+PER003,Kopiko 32gr,4000,40
+PER004,Mentos Mint 37gr,5000,50
+PER005,Fox's Candy 90gr,6000,60
+PER006,Halls Extra Strong 33gr,5000,50
+PER007,Sugus Mix 84gr,6000,60
+PER008,Alpenliebe Original 32gr,5000,50
+PER009,Milku 60gr,5000,50
+PER010,Tora Bika 16gr,2000,20
+PER011,Yupi Spaghetti 48gr,4000,40
+SNA024,Coklat Payung,2000,20
+SNA025,Beng Beng Wafer,3500,30
+SNA026,Richeese Wafer Roll,3000,30
+SNA027,Gery Cheese Wafer Roll 18gr,2000,20
+SNA028,Mama Suka Kue Kering 180gr,15000,150
+SNA029,Shiroi Koibito 12pcs,45000,450
+SNA030,Chocolate Lay's 68gr,10000,100
+SNA031,Oat Delight Granola 300gr,35000,350
+SNA032,Tropicana Slim Choco Drink Sachet,3000,30
+SNA033,Kacang Kulit Garuda 100gr,8000,80
+SNA034,Kacang Atom Garuda 100gr,8000,80
+SNA035,Kacang Disco 100gr,7000,70
+SNA036,Kacang Sukro 100gr,6000,60
+SNA037,Emping Melinjo 100gr,12000,120
+SNA038,Keripik Singkong 100gr,8000,80
+SNA039,Popcorn Karimanis 50gr,5000,50
+SNA040,Pop Corn Caramel 50gr,5000,50
+COK008,Twix Chocolate 50gr,10000,100
+COK009,Maltesers 36gr,10000,100
+COK010,M&M Peanut 45gr,10000,100
+BIS016,Regal Sandwich 56gr,7000,70
+SER001,Energen Cereal 32gr,4000,40
+SER002,Quaker Oat 400gr,30000,300
+SNA041,Fitbar Oat 22gr,5000,50
+COK011,Nestle KitKat Chunky 40gr,10000,100
+BIS017,Tuc Crackers 114gr,12000,120
+DET001,Rinso Liquid 1L,30000,300
+DET002,Rinso Cair 400ml,14000,140
+DET003,Rinso Bubuk 1kg,25000,250
+DET004,Soklin Liquid 900ml,28000,280
+DET005,Soklin Bubuk 1kg,23000,230
+DET006,Attack Liquid 900ml,25000,250
+DET007,Attack Bubuk 1kg,23000,230
+DET008,Daia Bubuk 1kg,18000,180
+DET009,Surf Liquid 900ml,23000,230
+SAB001,Sunlight 500ml,11000,110
+SAB002,Sunlight 400ml,9000,90
+SAB003,Mama Lemon 500ml,11000,110
+SAB004,Mama Lime 500ml,11000,110
+SAB005,Pril 300ml,9000,90
+SAB006,Vim Batu 300gr,7000,70
+PEM001,Bayclin Bleach 500ml,10000,100
+PEM002,Bayclin Spray 500ml,12000,120
+PEM003,So Klin Pembersih Lantai 650ml,13000,130
+PEM004,Wipol 780ml,13000,130
+PEM005,Supersol 800ml,10000,100
+PEM006,Karbol Wangi Cap Ayam 800ml,9000,90
+PEM007,Mr. Muscle 500ml,20000,200
+PEM008,Domestos Nomos 1L,15000,150
+PEM009,Vixal Pembersih Kloset 500ml,13000,130
+PEM010,Harpic 500ml,20000,200
+PEM011,Cif Krim 280gr,20000,200
+PEM012,F4 Floor Cleaner 500ml,8000,80
+PEM013,Pledge Furniture 175ml,35000,350
+INS001,Mortein Spray 600ml,28000,280
+INS002,Baygon Spray 600ml,30000,300
+INS003,Baygon Mat 30pcs,20000,200
+INS004,Hit Semprot 450ml,20000,200
+INS005,Raid Semprot 450ml,28000,280
+INS006,Fumakilla Coil 10pcs,15000,150
+OBA001,Diapet 4s,10000,100
+OBA002,Entrostop 4s,8000,80
+OBA003,Tolak Angin 15ml,5000,50
+OBA004,Antangin JRG 15ml,5000,50
+OBA005,OBH Combi 100ml,20000,200
+OBA006,Vicks Formula 44 100ml,18000,180
+OBA007,Bodrex 10s,8000,80
+OBA008,Paramex 10s,8000,80
+OBA009,Panadol 10s,9000,90
+OBA010,Feminax 10s,10000,100
+OBA011,Betadine 30ml,15000,150
+OBA012,Hansaplast 10s,7000,70
+OBA013,Minyak Kayu Putih Cap Lang 60ml,18000,180
+OBA014,Minyak Telon Lang 60ml,18000,180
+OBA015,Counterpain 60gr,28000,280
+OBA016,Balsem Geliga 40gr,8000,80
+OBA017,Salonpas 10s,8000,80
+OBA018,Dulcolax 5s,12000,120
+OBA019,Antimo 10s,12000,120
+OBA020,Promag 10s,10000,100
+OBA021,Mylanta 150ml,15000,150
+OBA022,Freshcare Roll On,8000,80
+OBA023,PK Kristal 25gr,5000,50
+TIS001,Tissue Paseo 250s,22000,220
+TIS002,Tissue Tessa 250s,20000,200
+TIS003,Tissue Nice 180s,18000,180
+TIS004,Tissue Jolly 200s,15000,150
+TIS005,Tissue My Clean 100s,10000,100
+TIS006,Tissue Basah Mitu 50s,12000,120
+TIS007,Tissue Basah Happy Tom 50s,10000,100
+HYG001,Softex Regular 10s,8000,80
+HYG002,Laurier 8s,10000,100
+HYG003,Kotex Regular 16s,15000,150
+HYG004,Always Regular 8s,9000,90
+HYG005,Charm Body Fit 8s,9000,90
+BAY001,Pampers Bayi M 14s,55000,550
+BAY002,Pampers Bayi L 12s,55000,550
+BAY003,Mamy Poko Pants M 10s,45000,450
+BAY004,Huggies Dry Pants M 12s,50000,500
+BAY005,Cussons Baby Oil 100ml,18000,180
+BAY006,Cussons Baby Powder 100gr,15000,150
+BAY007,Johnson Baby Shampoo 100ml,18000,180
+BAY008,Pigeon Baby Wash 200ml,22000,220
+BAY009,Mama Bear Lotion 200ml,20000,200
+RT001,Kotak Korek Api,2000,200
+RT002,Lilin Merah 12pcs,6000,600
+RT003,Karet Gelang 100gr,5000,500
+RT004,Kantong Plastik Kresek S,3000,300
+RT005,Kantong Plastik Kresek M,4000,400
+RT006,Kantong Sampah Besar 10s,8000,800
+RT007,Aluminium Foil 10m,12000,1200
+RT008,Cling Wrap 30m,13000,1300
+RT009,Tali Rafia 100m,8000,800
+RT010,Bola Kapur Barus 100gr,7000,701
+RT011,Glade Spray 225ml,22000,2201
+SAB007,Lifebuoy Sabun Batang 85gr,5000,50
+SAB008,Lux Sabun Batang 85gr,5000,50
+SAB009,Dettol Sabun Batang 85gr,7000,70
+SAB010,Dove Sabun Batang 85gr,7000,70
+SAB011,Biore Sabun Batang 85gr,8000,80
+SAB012,Lifebuoy Body Wash 250ml,18000,180
+SAB013,Lux Body Wash 250ml,18000,180
+SAB014,Dove Body Wash 250ml,22000,220
+SAB015,Dettol Body Wash 250ml,20000,200
+SAB016,Biore Body Wash 250ml,20000,200
+SAB017,Zwitsal Baby Wash 300ml,18000,180
+SAB018,Nuvo Antiseptic 250ml,18000,180
+LOT001,Shinzui Body Lotion 200ml,20000,200
+LOT002,Vaseline Intensive Care 200ml,22000,220
+LOT003,Citra Hazeline 200ml,18000,180
+LOT004,Nivea Soft 200ml,30000,300
+PER012,Olay Total Effects 50gr,60000,600
+PER013,Pond's Age Miracle 50gr,55000,550
+PER014,Garnier Light Complete 20ml,18000,180
+PER015,Clean & Clear 100ml,25000,250
+PER016,Biore Facial Wash 100ml,20000,200
+PER017,Wardah Facial Foam 100ml,22000,220
+PER018,Sunscreen Biore 30ml,25000,250
+PER019,Garnier Micellar Water 125ml,30000,300
+PER020,Ponds Facial Wash 100ml,20000,200
+PER021,Sabun Cuci Muka Himalaya 100ml,22000,220
+SAM001,Clear Shampoo 170ml,18000,180
+SAM002,Head & Shoulders 170ml,20000,200
+SAM003,Pantene 170ml,18000,180
+SAM004,Rejoice 170ml,15000,150
+SAM005,Sunsilk 170ml,15000,150
+SAM006,Dove Shampoo 170ml,18000,180
+SAM007,TRESemme 170ml,18000,180
+SAM008,Lifebuoy Shampoo 170ml,13000,130
+PER022,Ellips Hair Vitamin 6caps,8000,80
+PER023,Makarizo Hair Energy 170ml,20000,200
+PER024,Emeron Conditioner 170ml,13000,130
+PER025,Pantene Conditioner 170ml,18000,180
+PER026,Gatsby Hair Wax 75gr,20000,200
+PER027,Brylcreem 80gr,15000,150
+PER028,Gillette Mach3 4s,35000,350
+PER029,Gillette Sensor 2 5s,18000,180
+PER030,Schick Xtreme 4s,20000,200
+PER031,Gillette Series Gel 200ml,25000,250
+DEO001,Axe Deodorant Spray 150ml,22000,220
+DEO002,Rexona Deodorant Roll On 50ml,20000,200
+DEO003,Dove Deodorant Roll On 50ml,22000,220
+DEO004,Nivea Deodorant Roll On 50ml,20000,200
+DEO005,Cussons Imperial Leather Deo 50ml,18000,180
+PAS001,Pepsodent 190gr,14000,140
+PAS002,Sensodyne 100gr,28000,280
+PAS003,Colgate Total 120gr,17000,170
+PAS004,Formula Toothpaste 120gr,10000,100
+PAS005,Ciptadent 190gr,12000,120
+PAS006,Closeup 120gr,14000,140
+OBA024,Listerine 250ml,22000,220
+OBA025,Pepsodent Obat Kumur 250ml,15000,150
+OBA026,Sensodyne Obat Kumur 250ml,25000,250
+SIK001,Sikat Gigi Formula,7000,70
+SIK002,Sikat Gigi Oral-B,15000,150
+SIK003,Sikat Gigi Colgate,9000,90
+PER032,Veet Strip Cream 25ml,22000,220
+PER033,Nair Hair Remover 60ml,25000,250
+PER034,Betadine Antiseptic Solution 30ml,16000,160
+PER035,Freshkon Softlens,25000,250
+PER036,Optrex Eye Drops 10ml,18000,180
+PER037,Insto 7.5ml,15000,150
+KES001,Braun Ear Thermometer,320000,3200
+KES002,Omron Tensimeter Digital,350000,3500
+KES003,Masker Surgical 50s,35000,350
+KES004,Masker KN95 5s,25000,250
+KES005,Hand Sanitizer Antis 50ml,10000,100
+KES006,Dettol Hand Sanitizer 50ml,10000,100
+KES007,Wipol Tisu Antiseptik 10s,8000,80
+KES008,Testpack 1s,15000,150
+KES009,Kondom Durex Klasik 3s,35000,350
+KES010,Kondom Fiesta 3s,20000,200
+PER038,Sunscreen Neutrogena 30ml,45000,450
+KOS001,Revlon Lipstick 4gr,35000,350
+KOS002,Maybelline Mascara 8ml,80000,800
+KOS003,LA Colors Foundation 30ml,25000,250
+KOS004,Wardah Lipstick 4gr,30000,300
+KOS005,Pixy Compact Powder 12gr,25000,250
+KOS006,Emina BB Cream 20ml,30000,300
+KEB001,Cotton Bud Swisspers 100s,7000,70
+KEB002,Kapas Kecantikan 50gr,5000,50
+ALA001,Gunting Kuku Stainless,8000,80
+ALA002,Sisir Rambut,5000,50
+ALA003,Sikat Rambut Oval,12000,120
+ALA004,Nail File 2pcs,5000,50
+PER039,Facial Foam Senka 120ml,35000,350
+PER040,Hada Labo 100ml,55000,550
+PER041,Astringent Pond's 100ml,20000,200
+PER042,Micellar Water Garnier 400ml,45000,450
+PER043,Sunscreen Biore UV 30ml,28000,280
+PER044,Krim Pemutih Olay 40gr,50000,500
+MIE016,Indomie 85gr Goreng Bumbu Spesial,4000,40
+BER001,Beras Cianjur 5kg,75000,750
+BER002,Beras Rojolele 5kg,70000,700
+BER003,Beras Pandan Wangi 5kg,80000,800
+BUM001,Gula Pasir 1kg,14000,140
+BUM002,Gula Merah 250gr,8000,80
+BUM003,Garam Dapur 250gr,3000,30
+TEP001,Tepung Terigu Segitiga Biru 1kg,12000,120
+TEP002,Tepung Beras Roso 500gr,8000,80
+TEP003,Tepung Maizena 200gr,7000,70
+MIN098,Minyak Goreng Bimoli 1L,17000,170
+MIN099,Minyak Goreng Tropical 2L,30000,300
+MIN100,Minyak Goreng Fortune 1L,16000,161
+MIN101,Minyak Goreng Filma 2L,30000,301
+LEM001,Margarin Blue Band 200gr,10000,100
+LEM002,Margarin Simas 200gr,8000,80
+LEM003,Mentega Orchid 200gr,12000,120
+BUM004,Santan Kara 200ml,8000,80
+BUM005,Santan Kara 65ml,4000,40
+BUM006,Royco Bumbu Ayam 460gr,20000,200
+BUM007,Royco Bumbu Sapi 460gr,20000,200
+BUM008,Masako Bumbu Ayam 460gr,18000,180
+BUM009,Masako Bumbu Sapi 460gr,18000,180
+BUM010,Maggi Blok Ayam,2000,20
+BUM011,Maggi Blok Sapi,2000,20
+SAU001,Kecap Manis Bango 550ml,18000,180
+SAU002,Kecap Manis ABC 550ml,15000,150
+SAU003,Kecap Asin Kokita 135ml,7000,70
+SAU004,Saus Tomat ABC 335ml,12000,120
+SAU005,Saus Sambal Indofood 335ml,12000,120
+SAU006,Saus Sambal ABC 335ml,12000,120
+SAU007,Sambal Terasi ABC 135ml,10000,100
+SAU008,Sambal Oelek Indofood 140gr,9000,90
+BUM012,Bumbu Pecel Dewi Sri 100gr,7000,70
+BUM013,Bumbu Rendang Indofood 50gr,5000,50
+BUM014,Bumbu Gulai Indofood 50gr,5000,50
+BUM015,Bumbu Opor Indofood 50gr,5000,50
+BUM016,Bumbu Soto Indofood 45gr,4000,40
+BUM017,Bumbu Nasi Goreng Indofood 45gr,4000,40
+BUM018,Lada Bubuk 50gr,7000,70
+BUM019,Ketumbar Bubuk 50gr,6000,60
+BUM020,Kunyit Bubuk 50gr,6000,60
+BUM021,Jahe Bubuk 50gr,6000,60
+BUM022,Daun Salam Kering 10gr,3000,30
+BUM023,Kayu Manis Batang 20gr,5000,50
+BUM024,Cengkeh 20gr,8000,80
+BUM025,Vanili Bubuk 6gr,4000,40
+BUM026,Baking Powder 100gr,7000,70
+BUM027,Baking Soda 100gr,6000,60
+KUE001,Agar-agar Swallow 7gr,3000,30
+KUE002,Nutrijell 15gr,3000,30
+SEL001,Ovomaltine Spread 380gr,40000,400
+SEL002,Selai Coklat Indofood 170gr,12000,120
+SEL003,Selai Kacang Skippy 340gr,35000,350
+SEL004,Selai Strawberry Morin 250gr,15000,150
+MAD001,Madu Madurasa 150gr,20000,200
+MAD002,Madu Hutan Nasional 250gr,35000,350
+SUS001,Susu Kental Manis Indomilk 370gr,13000,130
+SUS002,Susu Kental Manis Frisian Flag 370gr,13000,130
+SUS003,Susu Kental Manis Bear Brand 386gr,16000,160
+SUS004,Susu Bubuk Dancow 400gr,50000,500
+SUS005,Susu Bubuk Indomilk 400gr,45000,450
+KAL001,Sarden ABC 155gr,12000,120
+KAL002,Sarden Maya 155gr,12000,120
+KAL003,Tuna Kaleng Gaga 185gr,14000,140
+KAL004,Kornet Tulip 340gr,30000,300
+KAL005,Kornet Pronas 198gr,18000,180
+DAG001,Abon Sapi Finna 100gr,25000,250
+DAG002,Sosis So Nice 375gr,30000,300
+DAG003,Nugget Fiesta 500gr,35000,350
+DAG004,Chicken Slice So Good 500gr,32000,320
+DAG005,Bakso Sapi Bernardi 250gr,25000,250
+DAI001,Keju Kraft 165gr,25000,250
+DAI002,Keju Eden 165gr,22000,220
+DAI003,Butter President 200gr,22000,220
+DAI004,Yogurt Cimory 100gr,7000,70
+SNA042,Wafer Tango Vanilla 130gr,10000,100
+KUE003,Kue Bolu Merk Sari Bumi 60gr,7000,70
+ROT001,Roti Tawar Sari Roti 300gr,18000,180
+ROT002,Roti Sobek Sari Roti 185gr,14000,140
+ROT003,Roti Kasur Sari Roti 130gr,12000,120
+ROT004,Roti Gandum Wonder 200gr,15000,150
+ROT005,Roti Kupas Wonder 200gr,13000,130
+ROT006,Roti Bluder 100gr,10000,100
+SER003,Cornflakes Kellog's 275gr,40000,400
+SER004,Milo 3in1 Sereal 250gr,30000,300
+SER005,Quaker Oats Instan 350gr,28000,280
+SER006,Oatmeal Quaker 400gr,35000,350
+PAS007,Pasta Spaghetti La Fonte 500gr,16000,160
+PAS008,Pasta Fettuccine 500gr,16000,160
+PAS009,Saus Pasta Bolognaise 330gr,20000,200
+KAL006,Tomat Kaleng Hunt's 400gr,15000,150
+BUM028,Tepung Bumbu Sajiku 200gr,9000,90
+BUM029,Tepung Bumbu Crispy Sasa 250gr,10000,100
+TEP004,Tepung Panir 100gr,8000,80
+TEP005,Tapioka 500gr,9000,90
+MIN102,Minyak Zaitun Bertolli 250ml,40000,401
+BUM030,Cuka Makan ABC 630ml,10000,100
+KOP001,Kopi Torabika Cappuccino 5s,10000,100
+KOP002,Kapal Api Special 65gr,8000,80
+KOP003,Nescafe Classic 20gr,7000,70
+TEH001,Teh Kotak Sosro 100s,45000,450
+TEH002,Teh Sariwangi 25s,8000,80
+TEH003,Teh Bendera 25s,7000,70
+MIN103,Cap Kaki Tiga Larutan 320ml,8000,81
+MIN104,Larutan Penyegar Worth 200ml,5000,51
+OBA027,Woods Peppermint 100ml,18000,180
+OBA028,Hufagrip Flu 10s,12000,120
+OBA029,Bodrexin Flu 10s,10000,100
+OBA030,Neo Entrostop 4s,9000,90
+OBA031,Antimo Anak 60ml,18000,180
+OBA032,Biogesic 10s,9000,90
+OBA033,Feminax Express 4s,12000,120
+SAB019,Dettol Hand Wash 250ml,18000,180
+SAB020,Lifebuoy Hand Wash 250ml,15000,150
+SAB021,Softsoap Hand Wash 250ml,20000,200
+TEH004,Teh Kampoe Ginger 30gr,8000,80
+TEH005,Teh Rosella Kering 20gr,10000,100
+MIN105,Jahe Wangi Hangat 200ml,5000,51
+MIN106,Milo 3in1 Activ 35gr,4000,41
+MIN107,Frisian Flag Full Cream 1L,16000,161
